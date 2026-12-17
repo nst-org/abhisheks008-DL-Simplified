@@ -1,3 +1,10 @@
+# How to run this app:
+#   Start it from the root of the repository (the folder that contains
+#   "AI Based Book Recommendation System"), not from inside "Web App":
+#       streamlit run "AI Based Book Recommendation System/Web App/app.py"
+#   Every file path below starts with "AI Based Book Recommendation System/",
+#   so the models and data are only found when the app is started from there.
+
 from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing.text import Tokenizer
 from tensorflow.keras.preprocessing.sequence import pad_sequences
