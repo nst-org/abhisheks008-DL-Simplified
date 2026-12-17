@@ -39,8 +39,8 @@ The models are:
 
 **VISUALIZATION**
 
-### Images of different Rice classes
-![Images of different Rice classes](../Images/images_from_dataset.png)
+### Images of different colon disease classes
+![Images of different colon disease classes](../Images/images_from_dataset.png)
 
 ### Model 1 (ANN Model) performance graphs
 ![Model 1 (ANN Model) performance graphs](../Images/model_1_plot.png)
