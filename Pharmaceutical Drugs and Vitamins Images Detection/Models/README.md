@@ -185,7 +185,7 @@ A pie chart illustrating the distribution of labels in the training dataset. The
 
 **According to the accuracy scores it can be concluded that DenseNet121 and Xception were able to perform good on this dataset.**
 
-Even though I haven't trained the models on entire dataset because of computational restraints . I only trained the models on 25% of the dataset. 
+These scores are based on training with 25% of the dataset, not the full dataset, because of computational limits.
 
 ## ✒️ Your Signature
 
