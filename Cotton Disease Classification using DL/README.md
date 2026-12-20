@@ -8,6 +8,8 @@ The objective of this project is to classify images of Cotton Leaves into 6 cate
 
 The dataset consists of 6 subdirectories dealing with 5 diseases (Aphids, Army Worms, Bacterial Blight, Powdery Mildew, Target Spot) and Healthy set: each set has approximately 520 images totalling to 3118 images.
 
+**Dataset link:** [Cotton Plant Disease on Kaggle](https://www.kaggle.com/datasets/dhamur/cotton-plant-disease) (also listed in [`Dataset/README.md`](./Dataset/README.md)).
+
 ### 🧾 **Description**
 
 The project deals with multiclass classification, classifying images into 6 categories: Aphids, Army Worms, Bacterial Blight, Powdery Mildew, Target Spot and Healthy.
