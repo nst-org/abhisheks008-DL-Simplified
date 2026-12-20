@@ -43,7 +43,7 @@ for all the three models that i have created, the parts excluding the model arch
        Fine-tuning involves taking the pre-trained model and adapting it to a new task or 
        dataset by training the top layers while keeping the lower layers frozen.
    
-       Load the pre-trained VGG16 model
+       Load the pre-trained VGG19 model 
    
        Freeze the layers in the base model
    
