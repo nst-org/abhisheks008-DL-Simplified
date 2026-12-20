@@ -37,6 +37,11 @@ Model Implementations: Utilizes three prominent CNN models:
 - Pandas: For data manipulation and analysis.
 - Matplotlib: For plotting and visualizing data.
 - Pillow: For image processing tasks.
+### Installation
+Run the following command to install the required libraries:
+```bash
+pip install tensorflow keras numpy pandas matplotlib pillow
+```
 
 ### 📊 Exploratory Data Analysis Results
 A total of 1556 images of the four varieties were captured.
