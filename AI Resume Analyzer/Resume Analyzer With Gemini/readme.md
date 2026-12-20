@@ -55,7 +55,7 @@ First, you need to set up the Flask backend that handles the resume analysis and
 5. Run the Flask backend server:
 
     ```bash
-    python app.py
+    python ai_powered_resume_analyzer.py
     ```
 
 The server should be running at `http://localhost:5000`.
