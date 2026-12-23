@@ -1,4 +1,3 @@
-import React from 'react';
 import { BarChart, Activity, Zap } from 'lucide-react';
 
 // Custom analytics based on security industry benchmarks
