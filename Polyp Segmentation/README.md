@@ -94,6 +94,12 @@ Detailed results and visualizations are provided for each model, showcasing thei
 
 ## Model Performance📊
 
+| Model | Accuracy | F1 Score | Jaccard Index (IoU) | Recall | Precision |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| U-Net | 0.94052 | 0.55769 | 0.44812 | 0.60501 | 0.61600 |
+| **ResUNet** | **0.95242** | **0.64726** | **0.53020** | **0.63822** | 0.75802 |
+| DeepLabV3+ | 0.94905 | 0.58536 | 0.47407 | 0.52060 | **0.78002** |
+
 ### U-Net
 - **Accuracy:** 0.94052
 - **F1 Score:** 0.55769
